@@ -8,22 +8,22 @@ README and CV are rendered on the github.com/jamesrweb profile page.
 ## Layout
 
 ```
-./                         # repository root
-├── .agents/               # agent configuration (DotAgents protocol)
-├── .git/                  # git internals
-├── .github/               # CI workflow
-├── node_modules/          # installed dependencies, gitignored
-├── .gitattributes         # git attributes
-├── .gitignore             # git ignore rules
-├── AGENTS.md              # this file
-├── biome.json             # Biome configuration
-├── CLAUDE.md              # symlink to AGENTS.md
-├── CV.md                  # the CV document
-├── LICENSE                # proprietary content licence
-├── package.json           # pnpm manifest and scripts
-├── pnpm-lock.yaml         # pnpm lockfile
-├── pnpm-workspace.yaml    # pnpm workspace settings
-└── README.md              # the profile README
+./                         # repository root.
+├── .agents/               # agent configuration (DotAgents protocol).
+├── .git/                  # git internals.
+├── .github/               # CI workflow.
+├── node_modules/          # installed dependencies, gitignored.
+├── .gitattributes         # git attributes.
+├── .gitignore             # git ignore rules.
+├── AGENTS.md              # this file.
+├── biome.json             # Biome configuration.
+├── CLAUDE.md              # symlink to AGENTS.md.
+├── CV.md                  # the CV document.
+├── LICENSE                # proprietary content licence.
+├── package.json           # pnpm manifest and scripts.
+├── pnpm-lock.yaml         # pnpm lockfile.
+├── pnpm-workspace.yaml    # pnpm workspace settings.
+└── README.md              # the profile README.
 ```
 
 ## Commands
@@ -65,9 +65,9 @@ gate to make a change pass. Fix the code, not the gate.
 
 ## Pointers
 
-- `.agents/agents.md` - the slim agent guidelines for this repository
-- `.agents/knowledge/repo-overview/` - the injected repo overview note
-- `README.md` - the human-facing documentation
+- `.agents/agents.md`: the slim agent guidelines for this repository.
+- `.agents/knowledge/repo-overview/`: the injected repo overview note.
+- `README.md`: the human-facing documentation.
 
 ## Open topics
 
