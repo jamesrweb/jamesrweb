@@ -1,10 +1,12 @@
 ---
-kind: note
-id: repo-overview
-title: Repo overview - jamesrweb
 context: auto
+createdAt: 1794106387
+id: repo-overview
+kind: note
 summary: What the profile repository is, how it is laid out, and how CI lints it.
 tags: overview, architecture, profile
+title: Repo overview - jamesrweb
+updatedAt: 1797508800
 ---
 
 # Repo overview - jamesrweb
